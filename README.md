@@ -40,7 +40,7 @@ Das Skript ist ein eigenes Hilfsskript. Es gehört nicht zum Projekt *community-
 ### 2.2 Aufruf auf dem Proxmox-Host
 
 ```bash
-bash -c "$(curl -fsSL [https://raw.githubusercontent.com/<USER>/<REPO>/main/odoo19-vm.sh](https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main/odoo19-vm.sh))"
+bash -c "$(curl -fsSL [https://raw.githubusercontent.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/main/odoo19-vm.sh](https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main/odoo19-vm.sh))"
 ```
 
 URL vorher prüfen, ohne etwas auszuführen:
