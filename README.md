@@ -1,5 +1,3 @@
-# proxmox-VM-Debian-mit-Odoo19
-Debian mit Odoo19
 # Odoo 19 in einer Proxmox-VM (Debian 13) – Installationsskript
 
 Das Skript `odoo19-vm.sh` legt auf einem **Proxmox-Host** eine **virtuelle Maschine** (keine LXC-Container-Variante) mit dem offiziellen Debian-13-Cloud-Image an und installiert darin Odoo 19 aus dem Nightly-`.deb`. Optional kommen die OCA-Module für den DATEV-Export (`l10n-germany`, `server-ux`) dazu. Der QEMU Guest Agent wird ohne Nachfrage installiert.
@@ -40,15 +38,15 @@ Das Skript ist ein eigenes Hilfsskript. Es gehört nicht zum Projekt *community-
 ### 2.2 Aufruf auf dem Proxmox-Host
 
 ```bash
-bash -c "$(curl -fsSL [https://raw.githubusercontent.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/main/odoo19-vm.sh](https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main/odoo19-vm.sh))"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/main/odoo19-vm.sh)"
 ```
 
 URL vorher prüfen, ohne etwas auszuführen:
 
 ```bash
-curl -fsSL https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main/odoo19-vm.sh | head -n 5
+curl -fsSL https://raw.githubusercontent.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/main/odoo19-vm.sh | head -n 5
 ```
-https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main
+
 Ein 404 bedeutet: Benutzername, Repository-Name oder Branch stimmen nicht.
 
 ### 2.3 Aufruf mit vorbelegten Werten
