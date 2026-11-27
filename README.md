@@ -40,15 +40,15 @@ Das Skript ist ein eigenes Hilfsskript. Es gehört nicht zum Projekt *community-
 ### 2.2 Aufruf auf dem Proxmox-Host
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/<USER>/<REPO>/main/odoo19-vm.sh)"
+bash -c "$(curl -fsSL [https://raw.githubusercontent.com/<USER>/<REPO>/main/odoo19-vm.sh](https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main/odoo19-vm.sh))"
 ```
 
 URL vorher prüfen, ohne etwas auszuführen:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<USER>/<REPO>/main/odoo19-vm.sh | head -n 5
+curl -fsSL https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main/odoo19-vm.sh | head -n 5
 ```
-
+https://github.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/tree/main
 Ein 404 bedeutet: Benutzername, Repository-Name oder Branch stimmen nicht.
 
 ### 2.3 Aufruf mit vorbelegten Werten
@@ -57,14 +57,14 @@ Umgebungsvariablen erscheinen in den Abfragen als Standard. Beispiel mit fester 
 
 ```bash
 VMID=201 IP=192.168.171.79/23 GW=192.168.170.1 DNS=192.168.170.1 \
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/<USER>/<REPO>/main/odoo19-vm.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/main/odoo19-vm.sh)"
 ```
 
 ### 2.4 Aufruf ohne Abfragen
 
 ```bash
 ASSUME_YES=yes VMID=201 \
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/<USER>/<REPO>/main/odoo19-vm.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/firestarter-smc/proxmox-VM-Debian-mit-Odoo19/main/odoo19-vm.sh)"
 ```
 
 `ASSUME_YES=yes` überspringt alle Fragen und die Rückfrage am Ende. Es gelten die Standardwerte bzw. die gesetzten Umgebungsvariablen.
